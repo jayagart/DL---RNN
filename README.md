@@ -4,7 +4,7 @@
 To develop a Recurrent Neural Network (RNN) model for predicting stock prices using historical closing price data.
 
 ## Problem Statement and Dataset
-
+Recurrent Neural Network (RNN) model for predicting stock prices using historical closing price data. Google stock prices are given in trainset.csv and testset.csv files. The dataset is available in the GitHub repository.
 
 
 ## DESIGN STEPS
